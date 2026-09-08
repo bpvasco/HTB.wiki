@@ -1,1 +1,0 @@
-Wiki criada resolvendo oos laboratórios do Hack The Box para desenvolver a parte de Blue-Team
